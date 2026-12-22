@@ -2,7 +2,7 @@
 _watch=("https://www.xnview.com/en/xnconvert" ">Version (\d[\d.]*\d+)\b")
 
 pkgname=xnconvert
-pkgver=1.116.0
+pkgver=1.118.0
 pkgrel=1
 pkgdesc="A powerful batch image-converter and resizer."
 url="https://www.xnview.com/en/xnconvert"
@@ -46,7 +46,7 @@ source=(
   "XnConvert-linux-x64_${pkgver}.tgz::https://download.xnview.com/versions/XnConvert/XnConvert-${pkgver}-linux-x64.tgz"
 )
 sha256sums=('3c85bfca539dd2e4b0310eead5a50aae6ed66a5a63b370dd1b622043c69a15b5'
-            '86c945be06c9f6830d3d011684acce6db49e4f9ff3aa7dfde1ed5646647200b6')
+            'b1678a13bb1dc232be5b118b79fe11dda887e0431294269e3a0fde2ed3ea377f')
 
 package() {
   install -dm755 "${pkgdir}/opt/${pkgname}"
