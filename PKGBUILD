@@ -50,7 +50,7 @@ sha256sums=('3c85bfca539dd2e4b0310eead5a50aae6ed66a5a63b370dd1b622043c69a15b5'
 
 package() {
   install -dm755 "${pkgdir}/opt/${pkgname}"
-  cp -dr XnConvert/* "${pkgdir}/opt/${pkgname}"
+  cp -dR XnConvert/* "${pkgdir}/opt/${pkgname}"
 
   install -dm755 "${pkgdir}/usr/bin"
   ln -s /opt/${pkgname}/xnconvert.sh "${pkgdir}/usr/bin/${pkgname}"
